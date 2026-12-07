@@ -1,0 +1,13 @@
+#include <QApplication>
+
+#include "mainwindow.hpp"
+
+int main(int argc, char* argv[]) {
+    QApplication app(argc, argv);
+    QApplication::setApplicationName(QStringLiteral("ElectroLab"));
+    QApplication::setOrganizationName(QStringLiteral("ElectroLab"));
+
+    MainWindow window;
+    window.show();
+    return QApplication::exec();
+}
