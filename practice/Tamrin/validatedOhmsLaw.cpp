@@ -17,9 +17,9 @@ int main() {
     else if (resistance == 0 || resistance < 0) {
         cout << "moghavemat manfi ya barabr 0 ndarim!";
     }
-
-    double current = voltage/resistance;
-    cout << "meghdar jaryan barabar ba " << current << " amper ast";
-
+    else {
+        double current = voltage/resistance;
+        cout << "meghdar jaryan barabar ba " << current << " amper ast";
+    }
     return 0;
 }
