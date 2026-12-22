@@ -19,6 +19,7 @@ int main() {
         case 'm':
         case 'M':
             cout << current*1000 << "mA";
+            break;
         default:
             cout << "entekhab namotabar";
             break;
